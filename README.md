@@ -35,4 +35,4 @@ Written by Samuel Dobrančin — Quality Engineer
 4+ years enterprise QA experience, focused on AI product quality.
 
 [GitHub](https://github.com/samuel-dobrancin-qa) ·
-[LinkedIn](https://linkedin.com/in/samuel-dobrancin-8a203a273)
+[LinkedIn](hwww.linkedin.com/in/samuel-dobrančin-8a203a273)
